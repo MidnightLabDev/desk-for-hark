@@ -4,13 +4,15 @@
 
 <p align="center">An unofficial Windows desktop app for <a href="https://hark.com">Hark</a>, with hotkeys, screenshots, themes and a proper tray icon.</p>
 
+> **Looking for the official app?** Hark now has its own Windows app. Get it from [hark.com/windows](https://hark.com/windows). Desk for Hark is a separate community project.
+
 > **Unofficial.** Desk for Hark is an independent open-source project. It is not affiliated with, endorsed by, or supported by Hark. "Hark" is a trademark of its owner. The app simply loads https://app.hark.com in its own window.
 
 <p align="center"><img src="docs/screenshot-christmas.webp" alt="Desk for Hark with the Christmas theme, Projects and the Files panel open"></p>
 
 ## Download
 
-Grab the latest installer from [Releases](https://github.com/MidnightLabDev/desk-for-hark/releases/latest):
+For the official Hark app, go to [hark.com/windows](https://hark.com/windows). To try Desk for Hark instead, grab the latest installer from [Releases](https://github.com/MidnightLabDev/desk-for-hark/releases/latest):
 
 - **`Desk.for.Hark_x.y.z_x64-setup.exe`** (recommended)
 - `Desk.for.Hark_x.y.z_x64_en-US.msi` (for managed installs)
